@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "hot": {
+      "command": "uvx",
+      "args": ["--python", "3.13", "--index", "https://addons.houroftwilight.net/mcp/simple", "hot-addon-mcp@latest"],
+      "env": {
+        "HOT_GAME_FOLDER": "${user_config.game_folder}",
+        "HOT_ADDON_WORKSPACE": "${user_config.workshop_folder}"
+      }
+    }
+  }
+}

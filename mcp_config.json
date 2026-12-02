@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hot": {
+      "command": "uvx",
+      "args": ["--python", "3.13", "--index", "https://addons.houroftwilight.net/mcp/simple", "hot-addon-mcp@latest"]
+    }
+  }
+}

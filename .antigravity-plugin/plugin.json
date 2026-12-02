@@ -1,0 +1,9 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "hour-of-twilight-addons",
+  "displayName": "Hour of Twilight addons",
+  "description": "Helps your AI make World of Warcraft 3.3.5a addons work on the Hour of Twilight server.",
+  "logo": "./icon.png",
+  "homepage": "https://addons.houroftwilight.net/",
+  "suggestedPrompts": ["Make an addon work on Hour of Twilight"]
+}

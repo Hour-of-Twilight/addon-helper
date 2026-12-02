@@ -1,0 +1,12 @@
+{
+  "name": "hour-of-twilight",
+  "description": "Hour of Twilight's AI helpers",
+  "owner": { "name": "Hour of Twilight", "url": "https://addons.houroftwilight.net/" },
+  "plugins": [
+    {
+      "name": "hour-of-twilight-addons",
+      "source": "./",
+      "description": "Make World of Warcraft 3.3.5a addons work on the Hour of Twilight server."
+    }
+  ]
+}

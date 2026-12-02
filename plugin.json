@@ -1,0 +1,18 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "hour-of-twilight-addons",
+  "description": "Helps your AI make World of Warcraft 3.3.5a addons work on the Hour of Twilight server.",
+  "author": { "name": "Hour of Twilight", "url": "https://addons.houroftwilight.net/" },
+  "homepage": "https://addons.houroftwilight.net/",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Hour of Twilight addons",
+        "shortDescription": "Make WoW 3.3.5a addons work on Hour of Twilight",
+        "developerName": "Hour of Twilight",
+        "websiteURL": "https://addons.houroftwilight.net/",
+        "logo": "./icon.png"
+      }
+    }
+  }
+}
