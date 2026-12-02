@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
   "mcpServers": {
-    "hot": {
+    "hour-of-twilight-addons": {
       "type": "stdio",
       "command": "uvx",
       "args": ["--python", "3.13", "--index", "https://addons.houroftwilight.net/mcp/simple", "hot-addon-mcp@latest"]
