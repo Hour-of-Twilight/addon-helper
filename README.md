@@ -18,4 +18,7 @@ on the website installs it. The helper updates itself each time your app starts 
 In Claude, the plugin's settings let you choose your HoT game folder and where working copies are kept. In any
 app you can also just tell the AI where your game is; it remembers that.
 
+**Experimental:** so far only tested in Claude. Problems in any app: please report them on our
+[Discord](https://discord.houroftwilight.net/).
+
 This repository is a mirror; the source lives in the HoT team's `hot-addon-mcp` repository (`plugin/`).
